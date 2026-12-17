@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+  <title>LAW PAL — Nigerian Legal Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-mark">L<span>✦</span></span>
+        <span><strong>LAW PAL</strong><small>LEGAL INTELLIGENCE</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-page="ask"><span class="nav-icon">✳</span> Ask LAW PAL <span class="nav-pill">AI</span></button>
+        <button class="nav-item" data-page="rights"><span class="nav-icon">◈</span> Know your rights</button>
+        <button class="nav-item" data-page="jurisdiction"><span class="nav-icon">⌖</span> Court & jurisdiction</button>
+        <button class="nav-item" data-page="documents"><span class="nav-icon">▤</span> Document review</button>
+        <button class="nav-item" data-page="institutions"><span class="nav-icon">▦</span> Institutions</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">?</div>
+          <strong>Need a human expert?</strong>
+          <p>Legal information is a starting point. Some matters need a qualified lawyer.</p>
+          <button class="text-link" data-page="institutions">Explore legal support →</button>
+        </div>
+        <div class="profile">
+          <div class="avatar">LP</div>
+          <div><strong>Guest workspace</strong><small>Prototype account</small></div>
+          <span class="dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs"><span>LAW PAL</span><b>/</b><strong id="crumb">Overview</strong></div>
+        <div class="top-actions">
+          <span class="status-dot"></span><span class="secure-label">Private workspace</span>
+          <button class="icon-button" id="helpBtn" title="About this prototype">ⓘ</button>
+          <div class="top-avatar">G</div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="page active" id="page-home">
+          <div class="canvas-head">
+            <div><span class="canvas-eyebrow">LAW PAL WORKSPACE / NIGERIA</span><h1>Legal intelligence, <em>connected.</em></h1><p>Bring your question to the centre. LAW PAL connects the relevant legal knowledge and practical next steps.</p></div>
+            <div class="canvas-actions"><button class="canvas-ghost" id="newProject">＋ New workspace</button><button class="canvas-save" id="saveProject">♧ Save</button></div>
+          </div>
+          <div class="legal-canvas" id="legalCanvas">
+            <div class="canvas-grid"></div>
+            <svg class="connections" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M300 205 C365 205 350 300 430 300"/><path d="M570 260 C640 260 620 130 690 130"/><path d="M575 355 C670 355 640 465 735 465"/><path d="M430 365 C360 430 390 490 300 490"/>
+              <circle cx="300" cy="205" r="3"/><circle cx="430" cy="300" r="3"/><circle cx="690" cy="130" r="3"/><circle cx="735" cy="465" r="3"/>
+            </svg>
+            <article class="agent-node research-node" data-page="rights">
+              <div class="node-top"><span class="node-symbol">⌕</span><span class="node-status"><i></i> Ready</span></div>
+              <h2>Statutory Research Agent</h2><p>Constitution · Acts · Regulations</p>
+              <div class="node-task">◉ Searching Nigerian legislation</div><div class="node-task">⌑ 1999 Constitution · CAMA 2020</div>
+              <div class="node-metric"><span>Knowledge coverage</span><b>Core sources</b></div><div class="node-meter"><i style="width:72%"></i></div>
+              <div class="node-foot"><span>Source library</span><b>NG / LEGAL</b></div>
+            </article>
+            <article class="agent-node case-node" data-page="institutions">
+              <div class="node-top"><span class="node-symbol">⚖</span><span class="node-status muted"><i></i> Reference</span></div>
+              <h2>Case Law & Precedent</h2><p>Judgments · Authorities · Principles</p>
+              <div class="node-task">◉ Identify relevant judicial decisions</div><div class="node-task">⌑ Trace binding and persuasive authority</div>
+              <div class="node-foot"><span>Case analysis</span><b>COURTS</b></div>
+            </article>
+            <article class="agent-node jurisdiction-node" data-page="jurisdiction">
+              <div class="node-top"><span class="node-symbol">⌖</span><span class="node-status"><i></i> Ready</span></div>
+              <h2>Jurisdiction Agent</h2><p>Which court or authority can hear it?</p>
+              <div class="node-task">◉ Court competence & subject matter</div><div class="node-task">⌑ Location · Parties · Relief sought</div>
+              <div class="node-foot"><span>Forum assessment</span><b>ROUTING</b></div>
+            </article>
+            <article class="agent-node plain-node" data-page="documents">
+              <div class="node-top"><span class="node-symbol">Aa</span><span class="node-status muted"><i></i> Available</span></div>
+              <h2>Plain Language Agent</h2><p>Legal language, made understandable</p>
+              <div class="node-task">◉ Explain rights, options and obligations</div><div class="node-task">⌑ Turn legal terms into everyday language</div>
+              <div class="node-foot"><span>Clarity engine</span><b>EXPLAIN</b></div>
+            </article>
+            <div class="canvas-center-label">4 CONNECTED LEGAL KNOWLEDGE LAYERS</div>
+            <form class="canvas-prompt" id="canvasPrompt">
+              <div class="prompt-meta"><span class="live-dot"></span> LAW PAL · LEGAL REASONING WORKSPACE <span class="prompt-meta-right">NIGERIA</span></div>
+              <textarea id="canvasQuestion" rows="3" placeholder="Describe your legal situation in your own words..."></textarea>
+              <div class="prompt-bottom"><button type="button" class="prompt-tool" id="promptAttach" title="Document review" data-page="documents">＋</button><button type="button" class="prompt-tool" data-page="jurisdiction" title="Find jurisdiction">⌖</button><span class="prompt-mode">Plain-language guidance <span>⌄</span></span><button type="submit" class="prompt-send">Analyse question&nbsp; ↗</button></div>
+            </form>
+            <div class="canvas-zoom"><button id="zoomOut">−</button><span id="zoomValue">100%</span><button id="zoomIn">＋</button><button id="resetCanvas" title="Reset view">⌾</button></div>
+            <div class="canvas-disclaimer">Illustrative knowledge architecture · Not connected to a verified legal database yet</div>
+          </div>
+          <div class="canvas-bottom"><div><span class="canvas-eyebrow">START WITH A REAL-LIFE QUESTION</span><strong>What do you need help understanding?</strong></div><div class="canvas-shortcuts"><button data-question="My landlord says I must leave tomorrow. What are my rights?">Housing & tenancy ↗</button><button data-question="My employer has not paid my salary. What can I do?">Employment ↗</button><button data-question="I bought a faulty product and the seller refuses a refund.">Consumer rights ↗</button><button data-question="I want to register a company in Nigeria. Where do I start?">Business law ↗</button></div></div>
+          <div class="disclaimer-strip"><span>ⓘ</span><p><strong>Prototype notice:</strong> LAW PAL currently demonstrates interface flows and sample responses. It is not yet connected to a verified, current Nigerian legal database and does not provide legal advice.</p></div>
+        </section>
+
+        <section class="page" id="page-ask">
+          <div class="page-heading"><div><span class="section-kicker">YOUR LEGAL COMPANION</span><h1>Ask LAW PAL</h1><p>Tell us what happened. You don't need legal terminology — just explain it in your own words.</p></div><span class="heading-badge">✦ AI ASSISTANT · DEMO</span></div>
+          <div class="chat-layout">
+            <div class="chat-main panel">
+              <div class="chat-top"><div class="assistant-avatar">L<span>✦</span></div><div><strong>LAW PAL Assistant</strong><small><span class="status-dot"></span> Demonstration mode</small></div><button class="clear-chat" id="clearChat">↻ New conversation</button></div>
+              <div class="chat-messages" id="chatMessages">
+                <div class="message assistant"><div class="message-avatar">L</div><div class="bubble"><strong>Hello. I'm LAW PAL.</strong><p>Describe your situation in everyday language. I'll help identify the legal topic, the information that may matter and possible next steps.</p><small>Demonstration assistant · Not a verified legal opinion</small></div></div>
+              </div>
+              <div class="suggestion-area"><span>TRY ASKING</span><div class="suggestions"><button data-prompt="My landlord says I must leave tomorrow.">My landlord wants me out</button><button data-prompt="My employer has not paid my salary.">Unpaid salary</button><button data-prompt="A shop refuses to refund a faulty item.">Faulty product refund</button></div></div>
+              <form class="chat-composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Describe your legal question..." required></textarea><button type="submit" aria-label="Send message">↑</button><div class="composer-foot">Avoid sharing passwords, bank details or highly sensitive personal information.</div></form>
+            </div>
+            <aside class="chat-aside">
+              <div class="panel side-panel"><span class="section-kicker">HOW IT WORKS</span><h3>From your words to a clearer path.</h3><div class="mini-step"><b>01</b><span><strong>Describe</strong><small>Tell us what happened.</small></span></div><div class="mini-step"><b>02</b><span><strong>Clarify</strong><small>We identify what facts matter.</small></span></div><div class="mini-step"><b>03</b><span><strong>Navigate</strong><small>Explore relevant law and next steps.</small></span></div></div>
+              <div class="panel source-note"><span class="section-kicker">SOURCE STANDARD</span><p>A production answer should link to the current law, relevant section and applicable court decisions. This prototype does not yet retrieve live legal authorities.</p></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page" id="page-rights">
+          <div class="page-heading"><div><span class="section-kicker">LEGAL KNOWLEDGE, WITHOUT THE JARGON</span><h1>Know your rights</h1><p>Explore common legal topics and discover the questions worth asking.</p></div></div>
+          <div class="search-bar"><span>⌕</span><input id="topicSearch" placeholder="Search topics, e.g. rent, salary, refund..."><kbd>SEARCH</kbd></div>
+          <div class="rights-grid" id="rightsGrid">
+            <article class="right-card" data-tags="housing tenancy landlord rent eviction deposit"><div class="right-top"><span class="topic-icon lilac">⌂</span><span>01 / PERSONAL</span></div><h3>Housing & tenancy</h3><p>Understand tenancy agreements, rent, notices, repairs, deposits and eviction processes.</p><div class="tag-row"><span>Tenancy</span><span>Property</span></div><button data-question="I have a question about my tenancy and housing rights.">Explore topic <b>↗</b></button></article>
+            <article class="right-card" data-tags="employment salary work contract dismissal labour"><div class="right-top"><span class="topic-icon mint">▣</span><span>02 / WORK</span></div><h3>Employment & labour</h3><p>Explore employment terms, unpaid wages, dismissal, workplace disputes and obligations.</p><div class="tag-row"><span>Employment</span><span>Contracts</span></div><button data-question="I have an employment or unpaid salary issue.">Explore topic <b>↗</b></button></article>
+            <article class="right-card" data-tags="consumer refund faulty product purchase seller"><div class="right-top"><span class="topic-icon peach">◇</span><span>03 / EVERYDAY</span></div><h3>Consumer rights</h3><p>Learn about defective products, misleading practices, refunds and complaint routes.</p><div class="tag-row"><span>Purchases</span><span>Complaints</span></div><button data-question="I need help understanding my consumer rights.">Explore topic <b>↗</b></button></article>
+            <article class="right-card" data-tags="business company cac cama contract tax"><div class="right-top"><span class="topic-icon blue">▤</span><span>04 / BUSINESS</span></div><h3>Business & companies</h3><p>Explore company registration, business obligations, commercial agreements and compliance.</p><div class="tag-row"><span>CAMA</span><span>Business</span></div><button data-question="I have a business registration or company law question.">Explore topic <b>↗</b></button></article>
+            <article class="right-card" data-tags="family marriage children inheritance"><div class="right-top"><span class="topic-icon rose">♡</span><span>05 / FAMILY</span></div><h3>Family matters</h3><p>Understand common questions involving family relationships, children and succession.</p><div class="tag-row"><span>Family</span><span>Succession</span></div><button data-question="I have a family law question.">Explore topic <b>↗</b></button></article>
+            <article class="right-card" data-tags="criminal police arrest bail rights"><div class="right-top"><span class="topic-icon gold">⚖</span><span>06 / JUSTICE</span></div><h3>Criminal law & rights</h3><p>Explore basic rights, arrest-related questions, due process and sources of assistance.</p><div class="tag-row"><span>Rights</span><span>Due process</span></div><button data-question="I need general information about criminal law or arrest-related rights.">Explore topic <b>↗</b></button></article>
+          </div>
+          <div class="notice-box"><span>ⓘ</span><p><strong>Important:</strong> Laws may differ between states and can change over time. A topic overview is not a determination of your legal position. Tell LAW PAL where the issue happened and seek professional advice where necessary.</p></div>
+        </section>
+
+        <section class="page" id="page-jurisdiction">
+          <div class="page-heading"><div><span class="section-kicker">KNOW WHERE YOUR MATTER BELONGS</span><h1>Court & jurisdiction finder</h1><p>Answer a few questions to explore which legal forum or institution may be relevant.</p></div><span class="heading-badge">JURISDICTION ENGINE · DEMO</span></div>
+          <div class="finder-layout">
+            <div class="panel finder-form">
+              <div class="form-progress"><span>MATTER DETAILS</span><span>DEMO ASSESSMENT</span></div>
+              <label for="matterType">What is your matter about?</label>
+              <select id="matterType"><option value="">Select a category</option><option value="employment">Employment or unpaid wages</option><option value="company">Company or corporate matter</option><option value="land">Land or property dispute</option><option value="consumer">Consumer complaint</option><option value="criminal">Criminal matter or arrest</option><option value="constitutional">Constitutional or fundamental rights</option><option value="tax">Tax dispute</option></select>
+              <label for="matterState">Where did it happen?</label>
+              <select id="matterState"><option value="">Select a state / territory</option><option>Lagos</option><option>Federal Capital Territory (Abuja)</option><option>Oyo</option><option>Rivers</option><option>Kano</option><option>Ogun</option><option>Enugu</option><option>Other state</option></select>
+              <label for="partyType">Who is involved?</label>
+              <select id="partyType"><option value="">Select the parties</option><option>Individual and individual</option><option>Employee and private employer</option><option>Employee and government employer</option><option>Company or corporate body</option><option>Government agency</option><option>Police or law enforcement</option><option>Consumer and business</option></select>
+              <label for="matterDetails">Briefly describe the issue <span>OPTIONAL</span></label>
+              <textarea id="matterDetails" rows="3" placeholder="Add details that may help explain the matter..."></textarea>
+              <button class="primary-btn full" id="findForum">Explore possible forum <span>→</span></button>
+              <small class="form-disclaimer">This is an educational routing demonstration, not a jurisdictional determination or filing recommendation.</small>
+            </div>
+            <div class="panel finder-result" id="finderResult"><div class="empty-illustration">⌖</div><span class="section-kicker">YOUR RESULTS WILL APPEAR HERE</span><h3>Find a possible starting point.</h3><p>Jurisdiction depends on the subject matter, parties, applicable law, location and procedural requirements. Complete the details to see an illustrative result.</p><div class="result-foot"><span>✦</span> LAW PAL jurisdiction guidance</div></div>
+          </div>
+          <div class="jurisdiction-info"><div><span class="section-kicker">WHY JURISDICTION MATTERS</span><h3>Not every court can hear every case.</h3></div><p>For example, sections 251 and 272 of the 1999 Constitution are important starting points for understanding the jurisdiction of the Federal High Court and State High Courts. The correct forum still depends on the complete facts and other applicable provisions.</p></div>
+        </section>
+
+        <section class="page" id="page-documents">
+          <div class="page-heading"><div><span class="section-kicker">MAKE THE FINE PRINT MAKE SENSE</span><h1>Understand a document</h1><p>Explore a document's structure, identify clauses to review and prepare better questions for a lawyer.</p></div><span class="heading-badge">DOCUMENT REVIEW · DEMO</span></div>
+          <div class="document-layout">
+            <div class="panel upload-panel">
+              <div class="upload-icon">▤</div><h3>Bring your document</h3><p>Choose a PDF, DOCX or TXT file to test the document review interface.</p>
+              <label class="file-drop" for="docFile"><span>＋</span><strong>Choose a file</strong><small>PDF, DOCX or TXT · Demo only</small><input type="file" id="docFile" accept=".pdf,.doc,.docx,.txt"></label>
+              <div class="file-selected" id="fileSelected">No document selected</div>
+              <div class="privacy-note">⌑ <span>Your test file stays in this browser session. This prototype does not upload it to a server.</span></div>
+            </div>
+            <div class="panel review-panel"><div class="review-head"><div><span class="section-kicker">REVIEW WORKSPACE</span><h3>Document insights</h3></div><span class="demo-label">SAMPLE OUTPUT</span></div><div class="sample-review"><div class="sample-icon">✧</div><strong>What LAW PAL can help identify</strong><p>In a connected version, the system can extract text, identify document type, summarise clauses and flag issues that may deserve professional review.</p></div><div class="review-item"><span class="review-number">01</span><div><strong>Plain-language summary</strong><small>What does this document say?</small></div><span>↗</span></div><div class="review-item"><span class="review-number">02</span><div><strong>Clauses to pay attention to</strong><small>Obligations, deadlines, penalties and termination.</small></div><span>↗</span></div><div class="review-item"><span class="review-number">03</span><div><strong>Questions to ask a lawyer</strong><small>Prepare for a more informed consultation.</small></div><span>↗</span></div><button class="outline-btn" id="demoReview">Preview sample document review</button></div>
+          </div>
+          <div class="notice-box"><span>ⓘ</span><p>Do not upload sensitive documents to this prototype. Real document analysis requires secure processing, access controls, retention policies and lawyer-reviewed evaluation.</p></div>
+        </section>
+
+        <section class="page" id="page-institutions">
+          <div class="page-heading"><div><span class="section-kicker">KNOW WHO TO CONTACT</span><h1>Institutions & legal support</h1><p>Explore public institutions that may be relevant to common legal and regulatory concerns.</p></div></div>
+          <div class="search-bar"><span>⌕</span><input id="institutionSearch" placeholder="Search institutions or areas of responsibility..."><kbd>SEARCH</kbd></div>
+          <div class="institution-grid" id="institutionGrid">
+            <article class="institution-card" data-tags="consumer protection fccpc goods services"><div class="institution-logo">FCCPC</div><div><span class="section-kicker">CONSUMER PROTECTION</span><h3>Federal Competition and Consumer Protection Commission</h3><p>Consumer rights, competition matters and complaints within its statutory remit.</p><a href="https://fccpc.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+            <article class="institution-card" data-tags="company registration cac business corporate"><div class="institution-logo">CAC</div><div><span class="section-kicker">BUSINESS REGULATION</span><h3>Corporate Affairs Commission</h3><p>Company and business name registration and corporate registry services.</p><a href="https://www.cac.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+            <article class="institution-card" data-tags="legal aid lawyer representation access justice"><div class="institution-logo">LAC</div><div><span class="section-kicker">ACCESS TO JUSTICE</span><h3>Legal Aid Council of Nigeria</h3><p>Information about legal aid services and eligibility for assistance.</p><a href="https://legalaidcouncil.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+            <article class="institution-card" data-tags="labour employment salary industrial disputes nicn"><div class="institution-logo">NICN</div><div><span class="section-kicker">EMPLOYMENT & LABOUR</span><h3>National Industrial Court of Nigeria</h3><p>A specialist court with constitutionally defined jurisdiction over specified labour and employment matters.</p><a href="https://nicnadr.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+            <article class="institution-card" data-tags="police criminal law enforcement complaints"><div class="institution-logo">NPF</div><div><span class="section-kicker">LAW ENFORCEMENT</span><h3>Nigeria Police Force</h3><p>Law enforcement and public safety. Urgent threats should be directed to appropriate emergency channels.</p><a href="https://www.npf.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+            <article class="institution-card" data-tags="data privacy personal information ndpc"><div class="institution-logo">NDPC</div><div><span class="section-kicker">DATA PROTECTION</span><h3>Nigeria Data Protection Commission</h3><p>Data protection regulation and personal data privacy matters.</p><a href="https://ndpc.gov.ng/" target="_blank" rel="noopener">Official website ↗</a></div></article>
+          </div>
+          <div class="notice-box"><span>ⓘ</span><p>This is an initial directory, not an endorsement or a determination that an institution has jurisdiction over a particular complaint. Confirm current contact details and procedures through official channels.</p></div>
+        </section>
+
+        <footer class="footer"><span>© 2026 LAW PAL</span><span>Built to make Nigerian law easier to understand.</span><button id="footerAbout">Prototype information</button></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="modalClose">×</button><span class="section-kicker">ABOUT THIS BUILD</span><h2>LAW PAL · Test prototype</h2><p>This website demonstrates the proposed user experience and product structure. The assistant, jurisdiction finder and document review contain sample logic only. They are not connected to a verified legal database, live case-law search or an AI service.</p><p>Before public deployment, connect authoritative legal sources, implement secure backend services, validate legal rules with Nigerian practitioners and conduct rigorous accuracy testing.</p><button class="primary-btn" id="modalOk">Understood</button></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
